@@ -1,5 +1,6 @@
 # Análisis y requisitos
 
+https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/2
 El administrador del evento debe ser capaz de administrar las horas de cada uno de los eventos. No está condicionado por ningún requisito anterior.
 Al administrador se le desplegarán las fechas disponibles, y una vez elegida la fecha se mostrará la lista de aulas junto con sus horas disponibles.
 Después aparecerá un menú que permita al administrador añadir, editar, borrar y mostrar información sobre los horarios reservados. 
