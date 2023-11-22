@@ -16,3 +16,5 @@ Diagrama de análisis:
 
 
 ![image](https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146239789/8425ff18-c377-4d41-a095-e2bc9cf7e425)
+
+https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/10
