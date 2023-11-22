@@ -7,3 +7,5 @@ https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/6
 # Diseño
 
 ![image](https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/114430358/75b39f22-e98b-429d-a9ce-c055487ebb53)
+
+https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/7
