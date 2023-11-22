@@ -12,3 +12,6 @@ correo electronico junto con las causas por las que el evento será cancelado.
 Una vez completado este caso de uso se podrá administrar la asistencia a los eventos.
 
 https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/2
+
+# Diseño
+![image](https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/114430358/dad6dacd-364d-4f74-a5e6-3f52e0f6f4d3)
