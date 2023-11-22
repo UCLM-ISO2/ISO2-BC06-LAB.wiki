@@ -9,4 +9,6 @@ tendrá las opciones de registrarse en cualquiera de ellos, anular un registro o
 se solapen entre sí, por pantalla aparecerá un aviso prohibiendo el registro y se volverá a la lista de eventos.
 
 Diagrama de análisis:
+
+
 ![image](https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146239789/8425ff18-c377-4d41-a095-e2bc9cf7e425)
