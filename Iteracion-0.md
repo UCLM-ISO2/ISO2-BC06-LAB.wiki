@@ -22,7 +22,6 @@ https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/2
 - Capa de dominio
 <img width="264" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/9ce85ff2-be43-4a71-a763-b3b7c5048855">
 <img width="277" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/269b2ca6-08c1-4a59-bd46-19de9feaca64">
-<img width="290" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/fdcb5e13-3418-4d2b-97e5-106d2b359441">
 <img width="270" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/4ec09845-63eb-42cc-bc66-b94ad6b0b51d">
 <img width="287" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/4e334c48-2519-4e34-8ce5-f8e258304e19">
 <img width="332" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/569a72c9-fbf9-4cb8-a9a6-3eae5d19fbd7">
