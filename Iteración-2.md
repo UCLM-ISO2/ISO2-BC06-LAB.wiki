@@ -22,3 +22,8 @@ Diagrama de análisis:
 
 
 https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/10
+
+# Diseño
+
+![image](https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/114430358/a930d0b2-a7a2-4e6d-9607-032b4a40fae7)
+
