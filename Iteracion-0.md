@@ -17,6 +17,8 @@ https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/2
 
 ![image](https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/114430358/40f6c83b-f04d-4fd8-a01c-20ba4e6bc64a)
 
+https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/3
+
 
 # Implementación
 
