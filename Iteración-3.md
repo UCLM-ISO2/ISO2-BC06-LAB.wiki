@@ -7,3 +7,7 @@ los sistemas de geolocalización del dispositivo del alumno, para asi recoger in
 si los dispositivos lo permiten, se abrirá una conexión Bluetooth para que asi el profesor pueda ejecutar una aplicación para realizar el registro en el evento
 
 https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/14
+
+# Diseño
+
+![image](https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/114430358/7a30265e-82fd-4084-a778-b1a485944448)
