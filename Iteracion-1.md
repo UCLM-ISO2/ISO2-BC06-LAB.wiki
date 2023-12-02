@@ -6,7 +6,8 @@ https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/6
 
 # Diseño
 
-![image](https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/114430358/75b39f22-e98b-429d-a9ce-c055487ebb53)
+![image](https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/114430358/10610f44-a102-4be1-a0cb-6d2a876bbb0b)
+
 
 https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/7
 
