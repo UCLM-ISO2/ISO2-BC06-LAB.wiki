@@ -33,7 +33,7 @@ https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/11
 
 Interfaz:
 
-<img width="284" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/86d200cf-420d-4d64-ae61-ecb9b10ec8dd">
+<img width="268" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/f9b89bdd-e933-45a7-8b08-ff2ddc819a1a">
 <img width="270" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/7535f51f-375c-4063-a2eb-abe9f4d1d1e2">
 
 Domino:
