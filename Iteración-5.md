@@ -1,1 +1,2 @@
 # Análisis y requisitos
+Para añadir eventos a un calendario particular, un prerrequisito será que debemos estar apuntados a un evento, para añadirlo debemos cerciorarnos a través de la aplicación que este evento no se haya celebrado ya. Bajo las restricciones anteriormente explicadas, podremos añadir el evento al calendario junto con toda su información, al igual que se sincronizara con nuestra cuenta y podremos verlo independientemente del dispositivo
