@@ -38,6 +38,7 @@ Interfaz:
 
 Domino:
 
+<img width="272" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/b20af5ca-959d-46ab-a1b0-05b19cec870d">
 <img width="333" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/d0d72701-f85b-42e2-b42d-ffe031abcff1">
 
 
