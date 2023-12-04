@@ -1,5 +1,5 @@
 # Análisis y Requisitos 
-El administrador debe poder realizar distintos tipos de consultas, parametrizables por tipos de evento, por grupo específico de
+Un organizador debe poder realizar distintos tipos de consultas, parametrizables por tipos de evento, por grupo específico de
 alumnos, y por rango de tiempo. Así, por ejemplo, un profesor puede:
 * Crear listados de los alumnos que han asistido a un determinado evento.
 * Crear listados de todos los eventos a los que ha asistido un determinado alumno.
