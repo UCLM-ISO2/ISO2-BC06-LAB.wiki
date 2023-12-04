@@ -17,8 +17,8 @@ https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/7
 Modificaciones con respecto a la iteración anterior
 
 - Capa de dominio
-<img width="272" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/b20af5ca-959d-46ab-a1b0-05b19cec870d">
 <img width="301" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/c752f6d5-9816-47a0-bcde-91998fcc15c8">
+<img width="161" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/6e0a6997-4e0b-4194-828e-6c25b856c61d">
 <img width="345" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/7d1f427d-8a7a-4c23-a36b-b33b713bf115">
 <img width="142" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/067ac398-10aa-4046-890a-a81dfde0c811">
 
