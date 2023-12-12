@@ -12,3 +12,4 @@ mediante los métodos utilizados en la recogida de asistencia por parte de los o
 
 https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/26
 # Implementación
+![image](https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146239789/73d6e4e2-6ae3-4dfc-a7da-bbf16fbb711b)
