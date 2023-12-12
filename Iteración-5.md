@@ -7,4 +7,11 @@ Para añadir eventos a un calendario particular, un prerrequisito será que debe
 
 ![image](https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146239789/3e9202cd-1965-4cb1-b583-51309f1765ab)
 
+
+https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/27
+
 # Implementación
+
+
+
+https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/36
