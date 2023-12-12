@@ -12,10 +12,17 @@ https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/27
 
 # Implementación
 Interfaz:
+
+
 ![image](https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146239789/fd01ed09-2eea-4fa3-a230-b4661472a95f)
 
 
+
+
 Dominio:
+
+
+
 ![image](https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146239789/f0096672-c4f9-4ccb-a66d-f95be7333377)
 ![image](https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146239789/bcb67b25-8aaa-4169-b7a7-16af39764998)
 ![image](https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146239789/68ffd0da-ef5e-4217-b68b-e8dbba2e1b57)
