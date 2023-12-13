@@ -32,6 +32,5 @@ https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/4
 <img width="280" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/4b408229-5684-4329-b6b5-80079c038c9c">
 
 - Capa de persistencia
-<img width="268" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/a36036a7-e71b-4672-8616-ae024d220b5c">
-<img width="252" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/7f51d5a1-1503-4296-97ea-bd278413f92d">
+<img width="246" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/121812801/d0ddc7cd-5940-4afd-bd51-a974c41c58cd">
 
