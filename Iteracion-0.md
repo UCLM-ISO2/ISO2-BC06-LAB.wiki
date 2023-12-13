@@ -27,7 +27,7 @@ https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/4
 <img width="287" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/4e334c48-2519-4e34-8ce5-f8e258304e19">
 <img width="129" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/56193771-2799-433a-911a-40161d892a1f">
 
-- Capa de presentación
+- Capa de interfaz
 <img width="351" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/9e687994-16f3-4bd4-89ba-a7fa3b2a07d7">
 <img width="280" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/4b408229-5684-4329-b6b5-80079c038c9c">
 
