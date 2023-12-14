@@ -14,6 +14,7 @@ https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/26
 # Implementación
 
 Dominio:
+
 <img width="453" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/121812801/eaba70cb-90da-4f59-bb28-5bb0d85c2f52">
 
 
@@ -21,5 +22,6 @@ https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/35
 # Pruebas
 
 Dominio:
+
 <img width="773" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/121812801/54b1674a-db44-4dd2-bc5e-e48e17df2462">
 https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/43
