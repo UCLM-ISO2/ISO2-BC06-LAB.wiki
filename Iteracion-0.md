@@ -49,4 +49,4 @@ https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/4
 <img width="465" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/121812801/253cffe3-abaa-43fa-9d65-8834d35ff63e">
 
 
-https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/5#event-11027468466
+https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/5
