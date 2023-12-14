@@ -31,7 +31,6 @@ Modificaciones con respecto a la iteración anterior
 
 - Dominio:
 <img width="708" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/121812801/d8f357f9-18c0-4134-ae6b-61308ca814fd">
-<img width="788" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/121812801/cb375805-bbf8-43ef-b7ff-8b3a62d15c50">
 <img width="780" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/121812801/ed808500-b95c-4fc7-9d19-df55d5d82b1c">
 <img width="532" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/121812801/35bbda6a-2eff-4ddb-81ee-ec37426fc5c0">
 
