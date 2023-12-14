@@ -39,7 +39,6 @@ https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/4
 * Capa de Dominio
 <img width="737" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/121812801/65f3f8b9-5c24-4aa5-94e6-b79fd7f11f29">
 <img width="682" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/121812801/589739f7-0678-4a28-9287-250f1859e1bc">
-<img width="567" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/121812801/454e24c4-163b-4790-9f4c-b3e2da9ac695">
 
 * Capa de Interfaz
 <img width="459" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/121812801/c91892bd-ba96-4388-9afa-e4bca5037188">
