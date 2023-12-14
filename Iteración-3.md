@@ -26,5 +26,19 @@ Dominio:
 <img width="340" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/06be3a5c-e765-46d3-bc00-ab724bc58410">
 <img width="275" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/aeec8f45-878a-48db-821b-ab074f5f41ef">
 
+https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/16
 
 
+# Pruebas
+
+Interfaz:
+
+<img width="604" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/121812801/919e464e-b189-4ac4-a05f-0b0a8de3b0e0">
+
+Dominio:
+
+<img width="567" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/121812801/454e24c4-163b-4790-9f4c-b3e2da9ac695">
+<img width="653" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/121812801/4eb86b26-8232-4d5a-a752-10071e0d09ed">
+
+
+https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/17
