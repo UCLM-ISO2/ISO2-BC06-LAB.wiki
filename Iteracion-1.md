@@ -20,7 +20,7 @@ Modificaciones con respecto a la iteración anterior
 <img width="301" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/c752f6d5-9816-47a0-bcde-91998fcc15c8">
 <img width="161" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/6e0a6997-4e0b-4194-828e-6c25b856c61d">
 <img width="345" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/7d1f427d-8a7a-4c23-a36b-b33b713bf115">
-<img width="322" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/121812801/32ac93ca-657a-42d7-978c-b4bb7d71180a">
+<img width="249" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/121812801/dd8ef2ee-6eca-422d-a066-c3f29a747576">
 
 - Interfaz:
 <img width="325" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146855794/d5fdc86c-ea3c-47f3-b883-e74cffb849ca">
@@ -32,7 +32,6 @@ Modificaciones con respecto a la iteración anterior
 - Dominio:
 <img width="708" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/121812801/d8f357f9-18c0-4134-ae6b-61308ca814fd">
 <img width="780" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/121812801/ed808500-b95c-4fc7-9d19-df55d5d82b1c">
-<img width="532" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/121812801/35bbda6a-2eff-4ddb-81ee-ec37426fc5c0">
 
 - Interfaz:
 <img width="756" alt="image" src="https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/121812801/f7985b4a-1187-4563-9689-f679b73fc4dd">
