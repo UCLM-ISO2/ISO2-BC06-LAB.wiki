@@ -24,6 +24,8 @@ Dominio:
 
 ![image](https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/146239789/687b7e0f-a1a0-4153-88ee-6192b1b8270f)
 
+# Pruebas
+![Captura de pantalla 2023-12-19 185828](https://github.com/UCLM-ISO2/ISO2-BC06-LAB/assets/39172295/698bdc2d-7b26-4f17-8f2b-6d26f4aaedcc)
 
 
 https://github.com/UCLM-ISO2/ISO2-BC06-LAB/issues/38
