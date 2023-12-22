@@ -17,3 +17,9 @@ Hemos aprendido a usar mejor GitHub ya que es la primera vez que estamos obligad
 
 ### Autoevaluación 
 Como bien he dicho antes, al principio nos costaba organizarnos y hemos hecho ciertas partes del trabajo un poco tarde, y siento que podríamos haber perfeccionado un par de cosas. Teniendo esto en cuenta, me daría una nota de 7/10
+
+## Álvaro López Megía
+Este proyecto exige constancia y alguna semana se me han juntado otras muchas cosas y me ha sido difícil llegar a todo. Por ello, he comprobado lo fundamental que es una buena planificación, e incluso saber adaptarla a nuevos eventos no planificados. En general cada uno ha dado un punto de vista distinto a las partes del proyecto y al final pese alguna pequeña duda que hemos tenido, creo que todo ha salido relativamente bien.
+
+He aprendido a utilizar nuevas funcionalidades de GitHub y otro enfoque más útil de cara al futuro, y por primera vez herramientas como Maven, Junit5... Todo me ha ayudado a entender de una forma útil la teoría y el objetivo de la asignatura.
+Me hubiera gustado haber hecho y empezado un poco antes. Con todo, yo me pondría una nota de alrededor de 7/10
