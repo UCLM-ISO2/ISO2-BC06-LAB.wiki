@@ -23,3 +23,10 @@ Este proyecto exige constancia y alguna semana se me han juntado otras muchas co
 
 He aprendido a utilizar nuevas funcionalidades de GitHub y otro enfoque más útil de cara al futuro, y por primera vez herramientas como Maven, Junit5... Todo me ha ayudado a entender de una forma útil la teoría y el objetivo de la asignatura.
 Me hubiera gustado haber hecho y empezado un poco antes. Con todo, yo me pondría una nota de alrededor de 7/10
+
+##Alberto Moreno Gómez
+Este proyecto ha sido uno de los más exigentes de los que he hecho en la carrera en cuanto a constancia. Lo más difícil del trabajo en mi opinión ha sido llevar la planificación al día y coordinarme con mis compañeros para que el proyecto saliera adelante.
+
+Con este trabajo he aprendido como sería desarrollar una aplicación y los pasos que hay que seguir para ello. También he aprendido a usar herramientas como Github y Maven las cuales pueden ser muy útiles en mi futuro profesional, Github permitiéndome hacer un control de versiones y Maven proporcionándome los conocimientos para realizar un testing en condiciones.
+
+Teniendo en cuenta las dificultades a la hora de realizar el proyecto y los resultados, yo me evaluaría con una nota de 7/10.
